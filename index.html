@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="وب‌سایت روان‌شناسی مهین کیکانلو؛ معرفی خدمات و درخواست رزرو وقت مشاوره">
+<title>مهین کیکانلو | روان‌شناسی و مشاوره</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+:root{--ink:#243b39;--muted:#647674;--green:#557b70;--mint:#e8f1ed;--cream:#fbfaf6;--gold:#c6a66b;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;background:#fbfaf6ed;backdrop-filter:blur(12px);z-index:5;border-bottom:1px solid #e9e9e1}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;font-size:1.15rem}.brand span{display:block;font-size:.72rem;color:var(--muted);font-weight:500}
+.links{display:flex;gap:24px;color:#526461;font-size:.9rem}.btn{display:inline-block;border:0;border-radius:12px;padding:11px 20px;background:var(--green);color:white;font:inherit;font-weight:600;cursor:pointer}.btn:hover{background:#3e6258}.btn.light{background:var(--mint);color:var(--ink)}
+.hero{padding:82px 0 70px;background:radial-gradient(circle at 15% 25%,#e6eee8 0,transparent 30%),linear-gradient(135deg,#f8f7f0,#edf3ee)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:55px}.eyebrow{color:var(--green);font-weight:700;font-size:.9rem}.hero h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.4;margin:12px 0 18px}.hero p{color:var(--muted);max-width:590px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.art{min-height:330px;border-radius:34px;background:linear-gradient(145deg,#d8e6dd,#a9c3b4);position:relative;overflow:hidden;display:grid;place-items:center}.art:before,.art:after{content:"";position:absolute;border:1px solid #ffffff9c;border-radius:50%;width:270px;height:270px}.art:after{width:190px;height:190px}.leaf{font-size:7rem;z-index:1;filter:drop-shadow(0 10px 8px #56766830)}.art-note{position:absolute;bottom:20px;background:#ffffffc9;padding:9px 18px;border-radius:30px;font-size:.85rem}
+section{padding:72px 0}.section-head{text-align:center;margin-bottom:35px}.section-head h2{font-size:2rem;margin:0 0 8px}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #edf0e9;border-radius:20px;padding:25px;box-shadow:0 10px 30px #233b3910}.icon{width:48px;height:48px;border-radius:15px;background:var(--mint);display:grid;place-items:center;font-size:1.4rem}.card h3{margin:13px 0 5px}.card p{color:var(--muted);font-size:.92rem;margin:0}
+.about{background:var(--mint)}.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px;align-items:center}.about-box{background:#fff;border-radius:24px;padding:32px;text-align:center}.about-box .symbol{font-size:4rem}.about h2{font-size:2rem;margin-top:0}.about p{color:#536965}
+.booking{background:#fff}.form{max-width:760px;margin:auto;background:var(--cream);padding:30px;border-radius:22px;border:1px solid #e9eee8}.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-weight:600;font-size:.9rem}input,select,textarea{width:100%;border:1px solid #dce4dc;border-radius:10px;padding:12px;background:#fff;font:inherit;color:var(--ink)}textarea{min-height:100px;resize:vertical}.hint{font-size:.8rem;color:var(--muted);margin-top:12px}
+.contact{text-align:center}.contact p{color:var(--muted)}footer{padding:24px 0;background:#263e3a;color:#e8f1ed;text-align:center;font-size:.85rem}
+.admin{position:fixed;left:16px;bottom:16px;z-index:10;box-shadow:0 8px 24px #0002}.edit-panel{display:none;position:fixed;left:16px;bottom:75px;width:min(340px,calc(100% - 32px));background:white;padding:18px;border-radius:16px;box-shadow:0 10px 40px #0003;z-index:10}.edit-panel.open{display:block}.edit-panel h3{margin:0 0 8px}.edit-panel p{font-size:.82rem;color:var(--muted)}.edit-panel input{margin:5px 0 10px}.toast{display:none;position:fixed;top:90px;left:50%;transform:translateX(-50%);background:#263e3a;color:white;padding:10px 18px;border-radius:10px;z-index:20}
+@media(max-width:760px){.links{display:none}.hero-grid,.about-grid{grid-template-columns:1fr}.hero{padding:55px 0}.art{min-height:230px}.cards{grid-template-columns:1fr}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}section{padding:55px 0}}
+</style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="#home"><span id="brandName">مهین کیکانلو</span><span>روان‌شناسی و مشاوره</span></a>
+  <div class="links"><a href="#about">درباره من</a><a href="#services">خدمات</a><a href="#booking">رزرو وقت</a><a href="#contact">ارتباط</a></div>
+  <a class="btn" href="#booking">درخواست مشاوره</a>
+</nav></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div><div class="eyebrow">فضایی امن برای شنیده‌شدن</div>
+    <h1 id="heroTitle">آرام‌تر فکر کنیم،<br>آگاهانه‌تر قدم برداریم.</h1>
+    <p id="heroText">در مسیر شناخت بهتر خود و ساختن رابطه‌ای سالم‌تر با زندگی، همراه شما هستیم. برای دریافت اطلاعات و درخواست زمان مشاوره، فرم رزرو را تکمیل کنید.</p>
+    <div class="hero-actions"><a class="btn" href="#booking">رزرو وقت مشاوره</a><a class="btn light" href="#about">آشنایی بیشتر</a></div>
+  </div>
+  <div class="art"><div class="leaf">🌿</div><div class="art-note">مهربانی با خود، آغاز تغییر است</div></div>
+</div></section>
+<section id="services"><div class="wrap"><div class="section-head"><h2>زمینه‌های مشاوره</h2><p>خدمات و حوزه‌های فعالیت را می‌توانید از بخش ویرایش تغییر دهید.</p></div>
+<div class="cards">
+  <article class="card"><div class="icon">🧠</div><h3>شناخت و رشد فردی</h3><p>گفت‌وگو درباره خودشناسی، هدف‌ها و مهارت‌های فردی.</p></article>
+  <article class="card"><div class="icon">🌱</div><h3>مدیریت استرس</h3><p>آشنایی با راهکارهای سالم برای کنارآمدن با فشارهای روزمره.</p></article>
+  <article class="card"><div class="icon">💬</div><h3>روابط و ارتباط مؤثر</h3><p>تقویت مهارت گفت‌وگو، مرزبندی و درک متقابل.</p></article>
+</div></div></section>
+<section class="about" id="about"><div class="wrap about-grid">
+  <div class="about-box"><div class="symbol">🌼</div><h3 id="aboutName">مهین کیکانلو</h3><span>روان‌شناسی و مشاوره</span></div>
+  <div><h2>درباره من</h2><p id="aboutText">به وب‌سایت مهین کیکانلو خوش آمدید. هدف این فضا فراهم‌کردن اطلاعات روشن درباره خدمات مشاوره و راهی ساده برای ثبت درخواست وقت است. اطلاعات تحصیلی، تخصص‌ها، مجوزها و سوابق حرفه‌ای را پس از تأیید خودتان در این قسمت وارد کنید.</p></div>
+</div></section>
+<section class="booking" id="booking"><div class="wrap"><div class="section-head"><h2>درخواست رزرو وقت</h2><p>فرم زیر را تکمیل کنید تا درخواست شما ثبت شود.</p></div>
+<form class="form" id="bookingForm"><div class="fields">
+  <div class="field"><label for="name">نام و نام خانوادگی</label><input id="name" required placeholder="نام شما"></div>
+  <div class="field"><label for="phone">شماره تماس</label><input id="phone" required type="tel" placeholder="شماره تماس"></div>
+  <div class="field"><label for="date">تاریخ پیشنهادی</label><input id="date" required type="date"></div>
+  <div class="field"><label for="time">زمان پیشنهادی</label><select id="time" required><option value="">انتخاب کنید</option><option>۹ تا ۱۲</option><option>۱۲ تا ۱۵</option><option>۱۵ تا ۱۸</option><option>۱۸ تا ۲۰</option></select></div>
+  <div class="field full"><label for="type">نوع جلسه</label><select id="type"><option>حضوری</option><option>آنلاین</option><option>فرقی ندارد</option></select></div>
+  <div class="field full"><label for="note">توضیح کوتاه (اختیاری)</label><textarea id="note" placeholder="در صورت تمایل، موضوع کلی درخواست را بنویسید."></textarea></div>
+  <div class="field full"><button class="btn" type="submit">ثبت درخواست رزرو</button></div>
+</div><div class="hint">توجه: این نسخه نمایشی است؛ درخواست‌ها فقط در همین مرورگر ذخیره می‌شوند و برای رزرو واقعی باید سامانه ثبت آنلاین و راه ارتباطی به سایت متصل شود.</div></form>
+</div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="section-head"><h2>ارتباط با من</h2><p id="contactText">برای هماهنگی و دریافت اطلاعات بیشتر، از طریق راه‌های ارتباطی اعلام‌شده اقدام کنید.</p></div><a class="btn" href="#booking">فرم درخواست وقت</a></div></section>
+</main>
+<footer>© <span id="year"></span> مهین کیکانلو — تمامی حقوق محفوظ است.</footer>
+<button class="btn admin" id="editToggle">✏️ ویرایش سایت</button>
+<div class="edit-panel" id="editPanel"><h3>ویرایش محتوای سایت</h3><p>تغییرات در همین مرورگر ذخیره می‌شوند. برای انتشار عمومی، فایل را دوباره بارگذاری کنید.</p>
+<label>عنوان اصلی</label><input id="editTitle">
+<label>متن معرفی صفحه اول</label><textarea id="editIntro"></textarea>
+<label>متن درباره من</label><textarea id="editAbout"></textarea>
+<label>متن ارتباط</label><input id="editContact">
+<button class="btn" id="saveEdit">ذخیره تغییرات</button> <button class="btn light" id="resetEdit">بازنشانی</button>
+</div><div class="toast" id="toast">تغییرات ذخیره شد</div>
+<script>
+const defaults={title:"آرام‌تر فکر کنیم، آگاهانه‌تر قدم برداریم.",intro:"در مسیر شناخت بهتر خود و ساختن رابطه‌ای سالم‌تر با زندگی، همراه شما هستیم. برای دریافت اطلاعات و درخواست زمان مشاوره، فرم رزرو را تکمیل کنید.",about:"به وب‌سایت مهین کیکانلو خوش آمدید. هدف این فضا فراهم‌کردن اطلاعات روشن درباره خدمات مشاوره و راهی ساده برای ثبت درخواست وقت است. اطلاعات تحصیلی، تخصص‌ها، مجوزها و سوابق حرفه‌ای را پس از تأیید خودتان در این قسمت وارد کنید.",contact:"برای هماهنگی و دریافت اطلاعات بیشتر، از طریق راه‌های ارتباطی اعلام‌شده اقدام کنید."};
+function apply(d){document.getElementById('heroTitle').textContent=d.title;document.getElementById('heroText').textContent=d.intro;document.getElementById('aboutText').textContent=d.about;document.getElementById('contactText').textContent=d.contact;}
+function current(){return {title:document.getElementById('editTitle').value,intro:document.getElementById('editIntro').value,about:document.getElementById('editAbout').value,contact:document.getElementById('editContact').value};}
+function fill(d){editTitle.value=d.title;editIntro.value=d.intro;editAbout.value=d.about;editContact.value=d.contact;}
+const saved=localStorage.getItem('mahinSiteContent');let data=defaults;if(saved){try{data={...defaults,...JSON.parse(saved)}}catch(e){}}apply(data);fill(data);
+const editToggle=document.getElementById('editToggle'),panel=document.getElementById('editPanel');
+editToggle.onclick=()=>panel.classList.toggle('open');
+document.getElementById('saveEdit').onclick=()=>{data=current();localStorage.setItem('mahinSiteContent',JSON.stringify(data));apply(data);panel.classList.remove('open');const t=document.getElementById('toast');t.style.display='block';setTimeout(()=>t.style.display='none',1800);};
+document.getElementById('resetEdit').onclick=()=>{localStorage.removeItem('mahinSiteContent');data=defaults;fill(data);apply(data);};
+document.getElementById('bookingForm').addEventListener('submit',e=>{e.preventDefault();const req={name:name.value,phone:phone.value,date:date.value,time:time.value,type:type.value,note:note.value,created:new Date().toISOString()};const all=JSON.parse(localStorage.getItem('mahinBookings')||'[]');all.push(req);localStorage.setItem('mahinBookings',JSON.stringify(all));alert('درخواست در این مرورگر ثبت شد. برای هماهنگی واقعی، باید سایت به سامانه رزرو متصل شود.');e.target.reset();});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
